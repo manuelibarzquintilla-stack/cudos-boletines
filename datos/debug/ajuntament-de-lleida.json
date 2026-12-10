@@ -3,17 +3,17 @@
  "titulo": "Notícies - La Paeria - Ajuntament de Lleida",
  "enlaces": [
   [
-   "Saltar al contingut",
+   "SALTAR AL CONTINGUT",
    "https://www.paeria.cat/ca/actualitat/noticies#content",
    ""
   ],
   [
-   "Saltar a la navegació",
+   "SALTAR A LA NAVEGACIÓ",
    "https://www.paeria.cat/ca/actualitat/noticies#mainMenu",
    ""
   ],
   [
-   "Informació de contacte",
+   "INFORMACIÓ DE CONTACTE",
    "https://www.paeria.cat/ca/actualitat/noticies#portal-info",
    ""
   ],
@@ -33,7 +33,7 @@
    ""
   ],
   [
-   "La meva carpeta",
+   "LA MEVA CARPETA",
    "https://valid.aoc.cat/o/oauth2/auth?scope=autenticacio_usuari&state=L0NpdXRhZGFuaWEsQVVURU5USUNBVCw1TzFBM1FNV0ZJ&redirect_uri=https://tramits.paeria.cat/valid.aspx&response_type=code&client_id=tramits.lleida.cat&approval_prompt=auto&access_type=offline",
    ""
   ],
@@ -561,6 +561,56 @@
    "Jump to content",
    "https://www.paeria.cat/ca/actualitat/noticies#container-content",
    ""
+  ],
+  [
+   "La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat",
+   "https://www.paeria.cat/ca/actualitat/noticies/pressupostos",
+   "Notícies > La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.paeria.cat/ca/actualitat/noticies/pressupostos",
+   "Notícies > La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat"
+  ],
+  [
+   "Twitter",
+   "https://twitter.com/share?url=https://www.paeria.cat/ca/actualitat/noticies/pressupostos",
+   "Notícies > La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat"
+  ],
+  [
+   "Whatsapp",
+   "https://api.whatsapp.com/send?text=https://www.paeria.cat/ca/actualitat/noticies/pressupostos",
+   "Notícies > La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat"
+  ],
+  [
+   "Email",
+   "mailto:?subject=La%20Paeria%20invertir%C3%A0%20prop%20de%20100%20milions%20d%E2%80%99euros%20en%20els%20pr%C3%B2xims%20dos%20anys%20per%20a%20la%20transformaci%C3%B3%20de%20la%20ciutat&body=https://www.paeria.cat/ca/actualitat/noticies/pressupostos",
+   "Notícies > La Paeria invertirà prop de 100 milions d’euros en els pròxims dos anys per a la transformació de la ciutat"
+  ],
+  [
+   "Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”",
+   "https://www.paeria.cat/ca/actualitat/noticies/alcalde-larrosa-201cnipro-portara-a-lleida-mes-llocs-de-treball-mes-coneixement-i-mes-talent201d",
+   "Notícies > Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/sharer/sharer.php?u=https://www.paeria.cat/ca/actualitat/noticies/alcalde-larrosa-201cnipro-portara-a-lleida-mes-llocs-de-treball-mes-coneixement-i-mes-talent201d",
+   "Notícies > Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”"
+  ],
+  [
+   "Twitter",
+   "https://twitter.com/share?url=https://www.paeria.cat/ca/actualitat/noticies/alcalde-larrosa-201cnipro-portara-a-lleida-mes-llocs-de-treball-mes-coneixement-i-mes-talent201d",
+   "Notícies > Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”"
+  ],
+  [
+   "Whatsapp",
+   "https://api.whatsapp.com/send?text=https://www.paeria.cat/ca/actualitat/noticies/alcalde-larrosa-201cnipro-portara-a-lleida-mes-llocs-de-treball-mes-coneixement-i-mes-talent201d",
+   "Notícies > Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”"
+  ],
+  [
+   "Email",
+   "mailto:?subject=Alcalde%20Larrosa:%20%E2%80%9CNIPRO%20portar%C3%A0%20a%20Lleida%20m%C3%A9s%20llocs%20de%20treball,%20m%C3%A9s%20coneixement%20i%20m%C3%A9s%20talent%E2%80%9D&body=https://www.paeria.cat/ca/actualitat/noticies/alcalde-larrosa-201cnipro-portara-a-lleida-mes-llocs-de-treball-mes-coneixement-i-mes-talent201d",
+   "Notícies > Alcalde Larrosa: “NIPRO portarà a Lleida més llocs de treball, més coneixement i més talent”"
   ],
   [
    "El Parc Agrobiotech Lleida aprova un pressupost de 4,5 milions per al 2027 i la creació del Consell Consultiu",
@@ -1268,119 +1318,384 @@
    "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
-   "Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà",
-   "https://www.paeria.cat/ca/actualitat/noticies/josep-colom-clou-lany-vines-a-lleida-amb-una-estrena-mundial-en-homenatge-al-pianista-lleidata",
-   "Notícies > Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà"
-  ],
-  [
-   "Facebook",
-   "https://www.facebook.com/sharer/sharer.php?u=https://www.paeria.cat/ca/actualitat/noticies/josep-colom-clou-lany-vines-a-lleida-amb-una-estrena-mundial-en-homenatge-al-pianista-lleidata",
-   "Notícies > Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà"
-  ],
-  [
-   "Twitter",
-   "https://twitter.com/share?url=https://www.paeria.cat/ca/actualitat/noticies/josep-colom-clou-lany-vines-a-lleida-amb-una-estrena-mundial-en-homenatge-al-pianista-lleidata",
-   "Notícies > Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà"
-  ],
-  [
-   "Whatsapp",
-   "https://api.whatsapp.com/send?text=https://www.paeria.cat/ca/actualitat/noticies/josep-colom-clou-lany-vines-a-lleida-amb-una-estrena-mundial-en-homenatge-al-pianista-lleidata",
-   "Notícies > Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà"
-  ],
-  [
-   "Email",
-   "mailto:?subject=Josep%20Colom%20clou%20l%27Any%20Vi%C3%B1es%20a%20Lleida%20amb%20una%20estrena%20mundial%20en%20homenatge%20al%20pianista%20lleidat%C3%A0&body=https://www.paeria.cat/ca/actualitat/noticies/josep-colom-clou-lany-vines-a-lleida-amb-una-estrena-mundial-en-homenatge-al-pianista-lleidata",
-   "Notícies > Josep Colom clou l'Any Viñes a Lleida amb una estrena mundial en homenatge al pianista lleidatà"
-  ],
-  [
-   "Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle",
-   "https://www.paeria.cat/ca/actualitat/noticies/lleida-acomiada-el-vespres-en-vers-amb-un-recital-poetic-dedicat-a-tots-els-i-les-poetes-que-han-passat-pel-cicle-interpretats-per-enric-kahn-i-sofia-colominas",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
-  ],
-  [
-   "Facebook",
-   "https://www.facebook.com/sharer/sharer.php?u=https://www.paeria.cat/ca/actualitat/noticies/lleida-acomiada-el-vespres-en-vers-amb-un-recital-poetic-dedicat-a-tots-els-i-les-poetes-que-han-passat-pel-cicle-interpretats-per-enric-kahn-i-sofia-colominas",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
-  ],
-  [
-   "Twitter",
-   "https://twitter.com/share?url=https://www.paeria.cat/ca/actualitat/noticies/lleida-acomiada-el-vespres-en-vers-amb-un-recital-poetic-dedicat-a-tots-els-i-les-poetes-que-han-passat-pel-cicle-interpretats-per-enric-kahn-i-sofia-colominas",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
-  ],
-  [
-   "Whatsapp",
-   "https://api.whatsapp.com/send?text=https://www.paeria.cat/ca/actualitat/noticies/lleida-acomiada-el-vespres-en-vers-amb-un-recital-poetic-dedicat-a-tots-els-i-les-poetes-que-han-passat-pel-cicle-interpretats-per-enric-kahn-i-sofia-colominas",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
-  ],
-  [
-   "Email",
-   "mailto:?subject=Lleida%20acomiada%20el%20Vespres%20en%20Vers%20amb%20un%20recital%20po%C3%A8tic%20dedicat%20a%20tots%20els%20i%20les%20poetes%20que%20han%20passat%20pel%20cicle&body=https://www.paeria.cat/ca/actualitat/noticies/lleida-acomiada-el-vespres-en-vers-amb-un-recital-poetic-dedicat-a-tots-els-i-les-poetes-que-han-passat-pel-cicle-interpretats-per-enric-kahn-i-sofia-colominas",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
-  ],
-  [
    "2",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=30",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "3",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=60",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "4",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=90",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "5",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=120",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "6",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=150",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "7",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=180",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "1363",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=40860",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "30 elements següents",
    "https://www.paeria.cat/ca/actualitat/noticies?b_start:int=30",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "Webs municipals",
    "https://www.paeria.cat/ca/ciutat/directori-de-webs/@@redirect_language?set_language=ca",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "Plànols",
    "https://www.paeria.cat/planols",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "Bústia ciutadana",
    "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=1817",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "Cita prèvia",
    "https://citaoficines.paeria.cat/",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
   ],
   [
    "Atenció ciutadana",
    "https://www.paeria.cat/ca/ajuntament/atencio-ciutadana/@@redirect_language?set_language=ca",
-   "Notícies > Lleida acomiada el Vespres en Vers amb un recital poètic dedicat a tots els i les poetes que han passat pel cicle"
+   "Notícies > Lleida i Mequinensa reforcen la seva col·laboració per impulsar el català, la cultura i noves oportunitats"
+  ],
+  [
+   "Xatbot Padró",
+   "https://www.paeria.cat/ca/serveis/padro/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "1000 Ulls",
+   "https://www.paeria.cat/ca/serveis/milulls",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Pla d'ús del català a Lleida",
+   "https://www.paeria.cat/ca/portada/banners/pla-dus-del-catala-a-lleida/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Plànol Metrominut a Lleida",
+   "https://www.paeria.cat/ca/portada/banners/planol-metrominut-a-lleida/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Canal de comunicació d'informants",
+   "https://www.paeria.cat/ca/ajuntament/informants",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Servei gratuït de recollida de voluminosos",
+   "https://urbanisme.paeria.cat/sostenibilitat/residus-i-neteja-viaria/que-pots-fer-amb/recollida-voluminosos",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ruta: Joan Oró i Lleida",
+   "https://www.paeria.cat/joanoro",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ofertes de treball públic",
+   "https://paeria.convoca.online/index.html?type=0",
+   "Notícies > T'interessa"
+  ],
+  [
+   "OAC360 La Paeria - Podem ajudar-te en la tramitació electrònica",
+   "https://adtende.es/lleida/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Expedició automàtica de certificats d'empadronament",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?IdTramit=2052",
+   "Notícies > T'interessa"
+  ],
+  [
+   "FACe - Entrada de factures electròniques",
+   "https://face.gob.es/es",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Xarxa d'autobusos de Lleida",
+   "https://www.moventis.es/ca/Marcas/autobusos-de-lleida",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Mapa dels semàfors vermells i radars",
+   "https://planol-de-la-ciutat-paeria.hub.arcgis.com/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Consulta de fotografies per infraccions",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=1010",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Consulta de dades de rebuts domiciliats",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=453",
+   "Notícies > T'interessa"
+  ],
+  [
+   "IdCat - Identitat Digital",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=545%20",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Mai demanem per telèfon ni WhatsApp: targetes de crèdit, dades bancàries ni pagaments",
+   "https://www.paeria.cat/ca/actualitat/noticies/l2019ajuntament-de-lleida-recorda-a-la-ciutadania-que-mai-demana-per-telefon-ni-whatsapp-els-numeros-de-targetes-de-credit-o-dades-bancaries",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Dret d'accés a la informació pública",
+   "https://www.paeria.cat/ca/portada/banners/dret-dacces-a-la-informacio-publica/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Promoció de la ciutat - convocatòria oberta",
+   "https://www.paeria.cat/ca/portada/banners/promocio-de-la-ciutat-convocatoria-oberta/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Nou servei de videoatenció ciutadana",
+   "https://www.paeria.cat/ca/serveis/sempreambtu/videoatencio",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Lleida Natura",
+   "https://lleidanatura.paeria.cat/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "On vagis, sempre amb tu",
+   "https://www.paeria.cat/sempreambtu",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Oferta d'ocupació Pública – convoca.online",
+   "https://paeria.convoca.online/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ofertes de feina gestionades per l’IMO",
+   "https://imolleida.paeria.cat/ca/persona/ofertes-de-feina-agencia-de-col-locacio/ofertes-de-feina-gestionades-per-l2019imo?set_language=ca",
+   "Notícies > T'interessa"
+  ],
+  [
+   "POUM Lleida 2025",
+   "https://www.paeria.cat/PoumLleida2025",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ecoactivitats 2026",
+   "https://urbanisme.paeria.cat/sostenibilitat/formacio-educacio-i-sensibilitzacio-ambiental/ecoactivitats-2026",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ordenança de civisme i convivència",
+   "https://seu.paeria.cat/normativaMilloradaAnunciPublic/categories/21",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Resident zona blava",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?IdTema=50&IdTramit=2426",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Sole MED",
+   "https://solemed.interreg-euro-med.eu/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Zona de Baixes Emissions de Lleida",
+   "https://www.paeria.cat/ca/serveis/zona-de-baixes-emissions-de-lleida",
+   "Notícies > T'interessa"
+  ],
+  [
+   "WhatsApp de l'Ajuntament de Lleida",
+   "https://www.paeria.cat/ca/serveis/apps-aplicacions-mobils/whatsapp-de-lajuntament-de-lleida/com-fer-lo-anar",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Xatbot Padró",
+   "https://www.paeria.cat/ca/serveis/padro/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "1000 Ulls",
+   "https://www.paeria.cat/ca/serveis/milulls",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Pla d'ús del català a Lleida",
+   "https://www.paeria.cat/ca/portada/banners/pla-dus-del-catala-a-lleida/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Plànol Metrominut a Lleida",
+   "https://www.paeria.cat/ca/portada/banners/planol-metrominut-a-lleida/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Canal de comunicació d'informants",
+   "https://www.paeria.cat/ca/ajuntament/informants",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Servei gratuït de recollida de voluminosos",
+   "https://urbanisme.paeria.cat/sostenibilitat/residus-i-neteja-viaria/que-pots-fer-amb/recollida-voluminosos",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ruta: Joan Oró i Lleida",
+   "https://www.paeria.cat/joanoro",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ofertes de treball públic",
+   "https://paeria.convoca.online/index.html?type=0",
+   "Notícies > T'interessa"
+  ],
+  [
+   "OAC360 La Paeria - Podem ajudar-te en la tramitació electrònica",
+   "https://adtende.es/lleida/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Expedició automàtica de certificats d'empadronament",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?IdTramit=2052",
+   "Notícies > T'interessa"
+  ],
+  [
+   "FACe - Entrada de factures electròniques",
+   "https://face.gob.es/es",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Xarxa d'autobusos de Lleida",
+   "https://www.moventis.es/ca/Marcas/autobusos-de-lleida",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Mapa dels semàfors vermells i radars",
+   "https://planol-de-la-ciutat-paeria.hub.arcgis.com/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Consulta de fotografies per infraccions",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=1010",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Consulta de dades de rebuts domiciliats",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=453",
+   "Notícies > T'interessa"
+  ],
+  [
+   "IdCat - Identitat Digital",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?Cercador=True&IdTramit=545%20",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Mai demanem per telèfon ni WhatsApp: targetes de crèdit, dades bancàries ni pagaments",
+   "https://www.paeria.cat/ca/actualitat/noticies/l2019ajuntament-de-lleida-recorda-a-la-ciutadania-que-mai-demana-per-telefon-ni-whatsapp-els-numeros-de-targetes-de-credit-o-dades-bancaries",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Dret d'accés a la informació pública",
+   "https://www.paeria.cat/ca/portada/banners/dret-dacces-a-la-informacio-publica/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Promoció de la ciutat - convocatòria oberta",
+   "https://www.paeria.cat/ca/portada/banners/promocio-de-la-ciutat-convocatoria-oberta/@@display-file/file",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Nou servei de videoatenció ciutadana",
+   "https://www.paeria.cat/ca/serveis/sempreambtu/videoatencio",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Lleida Natura",
+   "https://lleidanatura.paeria.cat/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "On vagis, sempre amb tu",
+   "https://www.paeria.cat/sempreambtu",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Oferta d'ocupació Pública – convoca.online",
+   "https://paeria.convoca.online/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ofertes de feina gestionades per l’IMO",
+   "https://imolleida.paeria.cat/ca/persona/ofertes-de-feina-agencia-de-col-locacio/ofertes-de-feina-gestionades-per-l2019imo?set_language=ca",
+   "Notícies > T'interessa"
+  ],
+  [
+   "POUM Lleida 2025",
+   "https://www.paeria.cat/PoumLleida2025",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ecoactivitats 2026",
+   "https://urbanisme.paeria.cat/sostenibilitat/formacio-educacio-i-sensibilitzacio-ambiental/ecoactivitats-2026",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Ordenança de civisme i convivència",
+   "https://seu.paeria.cat/normativaMilloradaAnunciPublic/categories/21",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Resident zona blava",
+   "https://tramits.paeria.cat/Ciutadania/DetallTramit.aspx?IdTema=50&IdTramit=2426",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Sole MED",
+   "https://solemed.interreg-euro-med.eu/",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Zona de Baixes Emissions de Lleida",
+   "https://www.paeria.cat/ca/serveis/zona-de-baixes-emissions-de-lleida",
+   "Notícies > T'interessa"
+  ],
+  [
+   "WhatsApp de l'Ajuntament de Lleida",
+   "https://www.paeria.cat/ca/serveis/apps-aplicacions-mobils/whatsapp-de-lajuntament-de-lleida/com-fer-lo-anar",
+   "Notícies > T'interessa"
+  ],
+  [
+   "Xatbot Padró",
+   "https://www.paeria.cat/ca/serveis/padro/",
+   "Notícies > T'interessa"
   ],
   [
    "Twitter",
@@ -1438,7 +1753,7 @@
    "Notícies > T'interessa"
   ],
   [
-   "Subscriure's",
+   "SUBSCRIURE'S",
    "https://paeria.us13.list-manage.com/subscribe?u=8aaec05d7c4a533e1ed4eafbd&id=d5e7750132",
    "Notícies > T'interessa"
   ],
@@ -1533,7 +1848,7 @@
    "Notícies > T'interessa"
   ],
   [
-   "Configurar",
+   "CONFIGURAR",
    "https://www.paeria.cat/ca/actualitat/noticies#",
    "Notícies > T'interessa"
   ]
