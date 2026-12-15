@@ -1,1161 +1,761 @@
 {
- "url": "https://dogc.gencat.cat/ca/sumari-del-dogc/?numDOGC=9813",
+ "url": "https://dogc.gencat.cat/ca/sumari-del-dogc/?numDOGC=9815",
  "titulo": "Sumari del DOGC. Diari Oficial de la Generalitat de Catalunya",
  "enlaces": [
   [
    "Castellano",
-   "https://dogc.gencat.cat/es/sumari-del-dogc/index.html?numDOGC=9813",
+   "https://dogc.gencat.cat/es/sumari-del-dogc/index.html?numDOGC=9815",
    ""
   ],
   [
-   "DOGC núm. 9812",
-   "https://dogc.gencat.cat/ca/sumari-del-dogc/?numDOGC=9812",
+   "DOGC núm. 9814",
+   "https://dogc.gencat.cat/ca/sumari-del-dogc/?numDOGC=9814",
    "Diari Oficial de la Generalitat de Catalunya"
   ],
   [
    "Descarrega sumari Descarrega sumari",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/jsp/captcha/RecaptchaServlet.jsp?dogcId=9813&sumari=true&language=ca_ES",
-   "DOGC núm. 9813"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/jsp/captcha/RecaptchaServlet.jsp?dogcId=9815&sumari=true&language=ca_ES",
+   "DOGC núm. 9815"
   ],
   [
    "Descarrega DOGC complet Descarrega DOGC complet",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?dogcId=9813&language=ca_ES",
-   "DOGC núm. 9813"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?dogcId=9815&language=ca_ES",
+   "DOGC núm. 9815"
   ],
   [
    "Veure el Suplement notificacions",
-   "https://dogc.gencat.cat/ca/sumari-del-suplement/?numDOGC=9813SN",
+   "https://dogc.gencat.cat/ca/sumari-del-suplement/?numDOGC=9815SN",
    "Sumari"
   ],
   [
-   "Decret 236/2026, de 9 de desembre, de creació de l'Oficina d'Atenció Ciutadana Integrada de la Generalitat de Catalunya a Sabadell",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061405",
-   "Disposicions generals > Departament de la Presidència"
+   "Resolució TER/4651/2026, de 10 de desembre, per la qual es fa públic l'Acord del Consell d'Administració de l'Agència Catalana de l'Aigua pel qual es modifica la base 8 de les bases reguladores d'una línia de subvencions adreçades als ens locals per a la redacció de projectes constructius per a l'execució d'actuacions adreçades a la millora de la capacitat dels sistemes de drenatge urbà, que redueixin els riscos d'inundació pluvial en nuclis urbans, fetes públiques mitjançant la Resolució ACC/1623/2024, de 10 de maig",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061672",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061405&type=01&language=ca_ES",
-   "Disposicions generals > Departament de la Presidència"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061672&type=01&language=ca_ES",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
-   "Edicte de 3 de desembre de 2026, sobre un acord de la Comissió Territorial d'Urbanisme de les Terres de l'Ebre referent a una modificació puntual del Pla d'ordenació urbanística municipal 013/2025, regulació de les actuacions i dels edificis inacabats, de Deltebre",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061416",
-   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061416&type=01&language=ca_ES",
-   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4615/2026, de 9 de desembre, de segona modificació de la Resolució TER/2515/2025, d'1 de juliol, per la qual s'aproven les bases reguladores per a la concessió d'ajuts, en règim de concurrència pública no competitiva, per a la promoció d'habitatges amb protecció oficial en sòls inscrits a la reserva pública de solars",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061434",
-   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència de l'Habitatge de Catalunya"
+   "Resolució TER/4652/2026, de 10 de desembre, per la qual es fa públic l'Acord del Consell d'Administració de l'Agència Catalana de l'Aigua pel qual es modifica la base 9 de les bases reguladores d'una línia de subvencions adreçades als ens locals per a l'execució d'actuacions de manteniment i conservació de lleres públiques en trams urbans del districte de conca fluvial de Catalunya i per a l'execució d'actuacions de prevenció i reparació dels danys en el domini públic hidràulic en trams urbans de lleres públiques de la part catalana de les conques compartides, fetes públiques mitjançant la Resolució TER/1611/2025, de 5 de maig",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061635",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061434&type=01&language=ca_ES",
-   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència de l'Habitatge de Catalunya"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061635&type=01&language=ca_ES",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
-   "Decret 237/2026, de 9 de desembre, de reestructuració del Departament d'Igualtat i Feminisme",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061366",
-   "Disposicions generals > Departament d'Igualtat i Feminisme"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061366&type=01&language=ca_ES",
-   "Disposicions generals > Departament d'Igualtat i Feminisme"
-  ],
-  [
-   "Resolució JUS/4559/2026, de 2 de desembre, per la qual s'inscriu al Registre de col·legis professionals de la Generalitat de Catalunya el Reglament del torn d'ofici i assistència al detingut de l'Il·lustre Col·legi de l'Advocacia de Tarragona",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061443",
-   "Altres disposicions > Departament de Justícia i Qualitat Democràtica"
+   "Resolució TER/4653/2026, de 10 de desembre, per la qual es fa públic l'Acord del Consell d'Administració de l'Agència Catalana de l'Aigua pel qual s'aproven les bases d'una línia de subvencions adreçades als ens locals per a l'execució d'actuacions de protecció davant d'avingudes que beneficiïn una zona urbana i d'actuacions de prevenció i reparació de danys en el domini públic hidràulic en trams urbans i es deleguen en la Direcció les facultats per aprovar i publicar les convocatòries corresponents i per resoldre l'atorgament de les subvencions",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061679",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061443&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Justícia i Qualitat Democràtica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061679&type=01&language=ca_ES",
+   "Disposicions generals > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
   ],
   [
-   "Acord GOV/310/2026, de 9 de desembre, pel qual s'autoritza l'ampliació de la plantilla pressupostària del Departament de Territori, Habitatge i Transició Ecològica per raó de l'ampliació dels serveis públics que es presten pel que fa al desplegament del Pla de barris i viles de Catalunya",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061441",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061441&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Acord GOV/311/2026, de 9 de desembre, pel qual s'autoritza l'Institut Cartogràfic i Geològic de Catalunya a alienar la totalitat de la seva participació en la societat Airbus Geotech, SA",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061398",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "Resolució TER/4650/2026, d'11 de desembre, per la qual es fa pública la part dispositiva de la Sentència de la Sala Contenciosa Administrativa (Secció Tercera) del Tribunal Superior de Justícia de Catalunya dictada en el procediment ordinari núm. 68/2022-I",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061656",
+   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica > Agència de l'Habitatge de Catalunya"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061398&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061656&type=01&language=ca_ES",
+   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica > Agència de l'Habitatge de Catalunya"
   ],
   [
-   "Resolució TER/4600/2026, de 6 de desembre, per la qual s'aprova la revisió dels peatges de la C-16 Túnels de Vallvidrera i els seus accessos",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061410",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061410&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4601/2026, de 6 de desembre, per la qual s'aprova la revisió dels peatges de la C-16 Túnel del Cadí i els seus accessos",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061427",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "Resolució REU/4662/2026, de 7 de desembre, per la qual s'aprova la convocatòria derivada de les bases reguladores dels ajuts postdoctorals Beatriu de Pinós 2026",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061634",
+   "Altres disposicions > Departament de Recerca i Universitats > Agència de Gestió d'Ajuts Universitaris i de Recerca"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061427&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061634&type=01&language=ca_ES",
+   "Altres disposicions > Departament de Recerca i Universitats > Agència de Gestió d'Ajuts Universitaris i de Recerca"
   ],
   [
-   "Resolució TER/4602/2026, de 6 de desembre, per la qual s'aprova la revisió anual de les tarifes i els peatges resultants de l'autopista C-16 Montserrat, Sant Cugat del Vallès - Terrassa - Manresa",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061428",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061428&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4603/2026, de 6 de desembre, per la qual s'aprova la revisió anual de les tarifes i els peatges resultants de l'autopista C-32 Pau Casals, Castelldefels - Sitges - el Vendrell",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061383",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "Resolució PRE/4643/2026, de 7 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per proveir un lloc de treball singular de la Direcció General d'Administració Local del Departament de la Presidència (convocatòria de provisió núm. PRE/56/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061651",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061383&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061651&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
-   "Acord GOV/312/2026, de 9 de desembre, pel qual es ratifica la modificació dels Estatuts del Consorci del Barri de la Mina i se n'aprova el text refós",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061389",
-   "Altres disposicions > Departament de Drets Socials i Inclusió"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061389&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Drets Socials i Inclusió"
-  ],
-  [
-   "Acord GOV/313/2026, de 9 de desembre, pel qual s'impulsa un pla de xoc integral per atendre infants, adolescents i joves amb trastorns del neurodesenvolupament i de salut mental d'elevada complexitat i alta dependència",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061411",
-   "Altres disposicions > Departament de Drets Socials i Inclusió"
+   "Resolució PRE/4644/2026, de 10 de desembre, per la qual es modifica el sistema de provisió del lloc de treball de viceintervenció de classe segona de la Diputació de Barcelona, reservat a personal funcionari d'Administració local amb habilitació de caràcter nacional de la subescala d'intervenció tresoreria, categoria d'entrada, i s'estableix el de lliure designació",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061627",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061411&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Drets Socials i Inclusió"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061627&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
-   "Acord GOV/314/2026, de 9 de desembre, pel qual s'autoritza l'Agència per a la Competitivitat de l'Empresa, ACCIÓ, a adquirir les accions de la societat Parc Tecnològic del Vallès, SA, titularitat del Consorci de la Zona Franca de Barcelona",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061386",
-   "Altres disposicions > Departament d'Empresa i Treball"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061386&type=01&language=ca_ES",
-   "Altres disposicions > Departament d'Empresa i Treball"
-  ],
-  [
-   "Resolució EMT/4557/2026, de 2 de desembre, per la qual es disposen la inscripció i la publicació de la modificació de l'XI Conveni col·lectiu autonòmic de l'ensenyament privat de Catalunya sostingut totalment o parcialment amb fons públics (codi de conveni núm. 79000575011994)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061421",
-   "Altres disposicions > Departament d'Empresa i Treball"
+   "Resolució PRE/4645/2026, de 10 de desembre, per la qual es modifica la classificació del lloc de treball de viceintervenció de classe primera de l'Ajuntament de Reus, reservat a personal funcionari d'Administració local amb habilitació de caràcter nacional, que passa a ser de classe segona, categoria d'entrada",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061667",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061421&type=01&language=ca_ES",
-   "Altres disposicions > Departament d'Empresa i Treball"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061667&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
-   "Resolució ARP/4619/2026, de 8 de desembre, de convocatòria pública per a l'accés a l'arrendament de parcel·les inscrites al Registre de parcel·les agrícoles i ramaderes en desús",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061404",
-   "Altres disposicions > Departament d'Agricultura, Ramaderia, Pesca i Alimentació"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061404&type=01&language=ca_ES",
-   "Altres disposicions > Departament d'Agricultura, Ramaderia, Pesca i Alimentació"
-  ],
-  [
-   "Acord GOV/316/2026, de 9 de desembre, pel qual s'aprova el Pla d'impuls del català en el món del treball 2026-2030 i es crea la Comissió per a l'impuls del català en el món del treball",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061446",
-   "Altres disposicions > Departament de Política Lingüística"
+   "Resolució PRE/4646/2026, de 30 de novembre, per la qual es resol la convocatòria de provisió, pel sistema de lliure designació, d'un lloc de treball de comandament de la Direcció General d'Administració Local del Departament de la Presidència (convocatòria de provisió núm. PRE/18/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061670",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061446&type=01&language=ca_ES",
-   "Altres disposicions > Departament de Política Lingüística"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061670&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de la Presidència"
   ],
   [
-   "Resolució JUS/4598/2026, de 4 de desembre, per la qual es resol el concurs per a la provisió de registres de la propietat, mercantils i de béns mobles número 326 convocat per la Resolució JUS/4100/2026, de 6 de novembre",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061442",
+   "Resolució ECF/4647/2026, de 30 de novembre, de cessament de la senyora Lucía Martínez Riberas com a responsable d'assistència legal de la Direcció General de Tributs i Joc del Departament d'Economia i Finances",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061640",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061640&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Resolució ECF/4648/2026, de 26 de novembre, de cessament del senyor Enrique Maria Gonzalez Vilela com a responsable de projectes de la Secretaria General al Departament d'Economia i Finances",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061675",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061675&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Resolució ECF/4649/2026, de 4 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió del lloc de responsable de coordinació administrativa d'acords i disposicions de l'Assessoria Jurídica del Departament d'Economia i Finances (convocatòria de provisió núm. ECF/30/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061616",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061616&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Economia i Finances"
+  ],
+  [
+   "Resolució JUS/4599/2026, de 3 de desembre, per la qual es convoca concurs de trasllats per a la provisió de llocs de treball genèrics vacants a l'Institut de Medicina Legal i Ciències Forenses de Catalunya entre funcionaris del cos de metges forenses",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061624",
    "Càrrecs i personal > Departament de Justícia i Qualitat Democràtica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061442&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061624&type=01&language=ca_ES",
    "Càrrecs i personal > Departament de Justícia i Qualitat Democràtica"
   ],
   [
-   "Resolució SLT/4617/2026, de 4 de desembre, de modificació de la Resolució SLT/4104/2026, de 6 de novembre, per la qual es fa pública la composició nominal del tribunal de la categoria d'administratiu/iva previst a la base 9.1 de la Resolució SLT/2380/2025, de 20 de juny, de convocatòria dels processos selectius, mitjançant el sistema de concurs oposició, per proveir places bàsiques de personal estatutari de l'Institut Català de la Salut (codi d'identificació convocatòria 100-2025)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061379",
+   "Resolució TER/4654/2026, de 3 de desembre, per la qual es resol la convocatòria del concurs específic de mèrits i capacitats per a la provisió d'un lloc de treball de comandament de la Direcció General d'Energia del Departament de Territori, Habitatge i Transició Ecològica (convocatòria de provisió núm. TER/26/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061643",
+   "Càrrecs i personal > Departament de Territori, Habitatge i Transició Ecològica"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061643&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de Territori, Habitatge i Transició Ecològica"
+  ],
+  [
+   "Resolució TER/4640/2026, de 2 de desembre, per la qual s'aprova i es fa pública la llista de la persona participant que ha superat el procés de selecció de la convocatòria CIM002-26, d'una plaça de tècnic/a de comunicació corporativa, personal laboral en règim de contractació laboral fixa, al centre de treball de Barcelona",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061658",
+   "Càrrecs i personal > Departament de Territori, Habitatge i Transició Ecològica > Centrals i Infraestructures per a la Mobilitat i les Activitats Logístiques, SAU"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061658&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament de Territori, Habitatge i Transició Ecològica > Centrals i Infraestructures per a la Mobilitat i les Activitats Logístiques, SAU"
+  ],
+  [
+   "Resolució SLT/4582/2026, de 2 de desembre, per la qual es fa pública la composició nominal del tribunal de la categoria de titulat/ada superior sanitari/ària en farmàcia previst a la base 9.1 de la Resolució SLT/2380/2025, de 20 de juny, de convocatòria dels processos selectius, mitjançant el sistema de concurs oposició, per proveir places bàsiques de personal estatutari de l'Institut Català de la Salut (codi d'identificació convocatòria 100-2025)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061623",
    "Càrrecs i personal > Departament de Salut > Institut Català de la Salut"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061379&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061623&type=01&language=ca_ES",
    "Càrrecs i personal > Departament de Salut > Institut Català de la Salut"
   ],
   [
-   "Resolució SLT/4618/2026, de 4 de desembre, de modificació de la Resolució SLT/4074/2026, de 6 de novembre, per la qual es fa pública la composició nominal del tribunal de la categoria d'auxiliar administratiu/iva previst a la base 9.1 de la Resolució SLT/2380/2025, de 20 de juny, de convocatòria dels processos selectius, mitjançant el sistema de concurs oposició, per proveir places bàsiques de personal estatutari de l'Institut Català de la Salut (codi d'identificació convocatòria 100-2025)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061435",
+   "Resolució SLT/4604/2026, de 3 de desembre, de modificació de la Resolució SLT/3268/2026, de 10 de setembre, per la qual es fa pública la composició nominal del tribunal previst a la base 9.1 de la Resolució SLT/2380/2025, de 20 de juny, de convocatòria dels processos selectius, mitjançant el sistema de concurs d'oposició, per proveir places bàsiques de personal estatutari de l'Institut Català de la Salut (codi d'identificació de la convocatòria 100-2025)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061669",
    "Càrrecs i personal > Departament de Salut > Institut Català de la Salut"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061435&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061669&type=01&language=ca_ES",
    "Càrrecs i personal > Departament de Salut > Institut Català de la Salut"
   ],
   [
-   "Resolució EDF/4620/2026, de 9 de desembre, per la qual es resol el procés de selecció de nou accés, mitjançant el sistema selectiu de concurs oposició, de la categoria professional de personal laboral de fisioterapeuta (B1) de la Generalitat de Catalunya al Departament d'Educació i Formació Professional (núm. de registre de la convocatòria L009/2025)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061439",
-   "Càrrecs i personal > Departament d'Educació i Formació Professional"
+   "Resolució EMT/4390/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/76/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061671",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061439&type=01&language=ca_ES",
-   "Càrrecs i personal > Departament d'Educació i Formació Professional"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061671&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
-   "Correcció d'errades a la Resolució DSI/4299/2026, de 16 de novembre, de convocatòria, mitjançant el sistema selectiu de concurs oposició, de l'oferta pública corresponent a la taxa de reposició de l'any 2025 i a places que van quedar vacants en convocatòries d'oferta pública anteriors en el marc del I Conveni col·lectiu de l'Agència Catalana de la Joventut, d'acord amb el Decret 254/2025, de 25 de novembre, d'agilització i simplificació dels processos selectius d'accés a l'ocupació pública de l'Administració de la Generalitat (DOGC núm. 9904, de 27.11.2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061353",
-   "Càrrecs i personal > Departament de Drets Socials i Inclusió > Agència Catalana de la Joventut"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061353&type=01&language=ca_ES",
-   "Càrrecs i personal > Departament de Drets Socials i Inclusió > Agència Catalana de la Joventut"
-  ],
-  [
-   "Acord GOV/315/2026, de 9 de desembre, de designació dels vocals en representació del Govern de la Generalitat de Catalunya al Consell Assessor del Centre Català d'Empresa i Drets Humans",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061362",
-   "Càrrecs i personal > Departament d'Unió Europea i Acció Exterior"
+   "Resolució EMT/4391/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/66/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061652",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061362&type=01&language=ca_ES",
-   "Càrrecs i personal > Departament d'Unió Europea i Acció Exterior"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061652&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
-   "Resolució de 4 de desembre de 2026, per la qual es fa pública l'adjudicació d'una plaça de lector dins el Programa Maria Goyri",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061338",
-   "Càrrecs i personal > Universitats catalanes > Universitat Rovira i Virgili"
+   "Resolució EMT/4392/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/64/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061625",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061338&type=01&language=ca_ES",
-   "Càrrecs i personal > Universitats catalanes > Universitat Rovira i Virgili"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061625&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
   ],
   [
-   "Resolució TER/4550/2026, de 24 de novembre, per la qual es renova l'autorització ambiental L1CS150478 de l'empresa Agromontlleu, SL, i s'hi incorpora una modificació no substancial, per a una activitat ramadera avícola, al terme municipal d'Artesa de Lleida (exp. L1RA190300)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061347",
+   "Resolució EMT/4393/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/65/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061632",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061632&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4394/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/63/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061662",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061662&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4395/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/62/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061665",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061665&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4396/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/61/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061659",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061659&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4397/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/60/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061636",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061636&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4398/2026, de 20 de novembre, de convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/50/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061680",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061680&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4655/2026, de 10 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/59/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061620",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061620&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4656/2026, de 10 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc de comandament del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/58/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061661",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061661&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4657/2026, de 9 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/57/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061639",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061639&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4658/2026, de 9 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/55/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061682",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061682&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4659/2026, de 9 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió de dos llocs singulars del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/51/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061648",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061648&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4660/2026, de 9 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc de comandament del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/48/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061638",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061638&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució EMT/4661/2026, de 9 de desembre, per la qual es resol la convocatòria de concurs específic de mèrits i capacitats per a la provisió d'un lloc singular del Departament d'Empresa i Treball (convocatòria de provisió núm. IU/42/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061653",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061653&type=01&language=ca_ES",
+   "Càrrecs i personal > Departament d'Empresa i Treball"
+  ],
+  [
+   "Resolució TER/4613/2026, de 29 de novembre, de la Direcció General d'Energia, per la qual es deixa sense efecte la Resolució TER/3568/2024, de 20 de setembre, per la qual s'atorguen a Subestació Elèctrica Gurb, AIE, l'autorització administrativa prèvia i l'autorització administrativa de construcció del projecte de la planta solar fotovoltaica anomenada PS Coll de Bassa, de 2,25 MW de potència instal·lada sobre terreny en sòl no urbanitzable, al terme municipal de Sant Feliu Sasserra, a la comarca del Lluçanès (exp. FUE-2023-03336110, ref. 02743) (DOGC núm. 9267, de 14.10.2024)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061646",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061347&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061646&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4551/2026, de 24 de novembre, per la qual es renova l'autorització ambiental LA20100047 de l'empresa Agrocardoner, SL, i s'hi incorpora una modificació no substancial, per a una activitat ramadera porcina, al terme municipal de Vila-sana (exp. L1RA190404)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061429",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061429&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4552/2026, de 24 de novembre, per la qual es renova l'autorització ambiental L1RP140455 de l'empresa Agropecuària d'Artesa de Segre, SCCL, i s'hi incorpora una modificació no substancial, per a l'activitat de fàbrica de pinsos, selecció de llavors, emmagatzematge d'adobs i matèries primeres, situada al terme municipal d'Artesa de Segre (exp. L1RA210067)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061407",
+   "Anunci pel qual se sotmet a informació pública la sol·licitud d'autorització administrativa prèvia i autorització administrativa de construcció del projecte d'ampliació per hibridació de la planta solar fotovoltaica de 14.964 kW Constantí 42, amb una planta d'emmagatzematge de 5.040 kW, sobre terreny en sòl no urbanitzable, al terme municipal de Constantí, a la província de Tarragona (exp. FUE-2026-05133151, ref. 02512 - Fase 2)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061629",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061407&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061629&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4553/2026, de 19 de novembre, per la qual es deixa sense efectes l'autorització ambiental LAAD070018 atorgada a Agropecuària Sanro, SL, per a l'activitat ramadera porcina, situada al polígon 1, parcel·la 82, del terme municipal d'Alguaire",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061372",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061372&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4554/2026, de 19 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental LA20080164 atorgada a l'empresa Capdevila Torrent Ramaders, SL, per a l'exercici d'una activitat ramadera porcina, al terme municipal d'Alcarràs (exp. L1CNS260181)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061395",
+   "Anunci d'informació pública sobre la sol·licitud de modificació substancial de l'autorització ambiental amb declaració d'impacte ambiental de l'activitat porcina promoguda per Joan Bosch Ramaders, SL, al terme municipal d'Almacelles (exp. FUE-2026-05103813)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061642",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061395&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061642&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4555/2026, de 19 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental L2BRA150334 atorgada a l'empresa Griñó Ecològic, SA, per a una activitat de planta de compostatge, al terme municipal d'Alguaire (exp. L2BCNS240415)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061360",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061360&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4556/2026, de 19 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental L1RA180624 atorgada a l'empresa Ramon 92, SCP, per a l'exercici d'una activitat ramadera porcina, al terme municipal d'Oliola (exp. L1CNS260191)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061348",
+   "Anunci d'informació pública sobre la sol·licitud de modificació substancial de l'autorització ambiental amb declaració d'impacte ambiental de l'activitat d'escorxador porcí, sala d'especejament, triperia i magatzem frigorífic promoguda per Mafriges, SA, al terme municipal de Sant Vicenç de Torelló (exp. FUE-2024-04167854)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061633",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061348&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061633&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4561/2026, de 3 de desembre, per la qual s'emet l'informe ambiental estratègic del Pla especial urbanístic a la masia de les Bergadanes, al terme municipal del Pla del Penedès (exp. OTAABA20240091)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061423",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061423&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4562/2026, de 18 d'octubre, per la qual es renova l'autorització ambiental BA20100142 i s'hi incorpora una modificació no substancial de l'empresa Llordella Sala, SL, per a una activitat ramadera porcina d'engreix i bovina de carn, ubicada al terme municipal de Cardona (exp. B1RA190662)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061337",
+   "Anunci d'informació pública sobre la sol·licitud d'autorització administrativa prèvia, d'autorització administrativa de construcció, de declaració d'utilitat pública i d'avaluació d'impacte ambiental corresponent al projecte d'execució de repotenciació i millores en la línia aèria d'alta tensió de 110 kV de doble circuit Asland - Sant Fost i Cerdanyola - Sant Andreu (tram 2), als termes municipals de Montcada i Reixac, Barcelona i Santa Coloma de Gramenet (exp. FUE-2025-04363090)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061622",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061337&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061622&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4563/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental núm. BA20070269 atorgada a l'empresa Illa Castell, SA, d'una activitat ramadera porcina de producció de garrins a la granja El Pla de la Senyora, al terme municipal d'Oristà (exp. B1CNS240401)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061358",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061358&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4564/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental BA20060115 de l'empresa Texia Finishing, SA, per a una activitat de tractament de productes tèxtils, situada al terme municipal de Monistrol de Montserrat (exp. B1CNS230181)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061370",
+   "Anunci d'informació pública sobre la sol·licitud d'autorització administrativa prèvia, d'autorització administrativa de construcció, de declaració d'utilitat pública i d'avaluació d'impacte ambiental corresponent al projecte d'execució de repotenciació i millores en la línia aèria d'alta tensió de 110 kV de doble circuit Cerdanyola - Asland i Cerdanyola - Sant Andreu (tram 1), als termes municipals de Cerdanyola del Vallès i Montcada i Reixac (exp. FUE-2025-04382850)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061683",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061370&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061683&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4565/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental núm. B1CS180246 de l'empresa Vilatamà, SL, per a l'exercici d'una activitat ramadera porcina a desenvolupar a la granja Plangivert, al terme municipal de Prats de Lluçanès (exp. B1CNS230693)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061350",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061350&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4566/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental B1RA190033 atorgada a l'empresa Casas-Puigllong, SL, per a una activitat ramadera porcina d'engreix a la granja Mas Puigllong, al terme municipal de Gurb (exp. B1CNS260210)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061403",
+   "Anunci d'informació pública sobre la sol·licitud d'autorització administrativa prèvia, d'autorització administrativa de construcció, de declaració d'utilitat pública i d'avaluació d'impacte ambiental corresponent al projecte d'execució de la línia aèria d'alta tensió de 110 kV de simple circuit Asland - Sant Fost (tram 3), als termes municipals de Santa Coloma de Gramenet, Montcada i Reixac, Badalona i Sant Fost de Campsentelles (exp. FUE-2025-04363104)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061673",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061403&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061673&type=01&language=ca_ES",
    "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
   ],
   [
-   "Resolució TER/4567/2026, de 17 de novembre, per la qual es considera substancial la modificació de l'autorització ambiental núm. B1RA180821 atorgada a l'empresa Granja Daniel, SL, per a l'exercici d'una activitat ramadera porcina, al terme municipal d'Avinyó (B1CNS250146)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061369",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "Anunci sobre convocatòria per a la provisió d'un lloc de treball en règim de contracte laboral indefinit en la modalitat de contracte de relleu al servei de Coordinació Logística Sanitària, AIE",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061647",
+   "Anuncis > Altres ens > Coordinació Logística Sanitària, AIE"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061369&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061647&type=01&language=ca_ES",
+   "Anuncis > Altres ens > Coordinació Logística Sanitària, AIE"
   ],
   [
-   "Resolució TER/4568/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental B1RA190061 atorgada a l'empresa Subiranas Oliveras, SA, per a l'exercici d'una activitat ramadera porcina, al terme municipal de les Masies de Voltregà (exp. C1CNS260053)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061415",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061415&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Resolució TER/4569/2026, de 19 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental núm. BA20090147/148 atorgada a l'empresa SVC Chemical Storage Services, SL, per a una activitat de mescla i emmagatzematge de productes químics per a la seva distribució afectada per la normativa d'accidents greus en els municipis de Sant Vicenç de Castellet i Castellbell i el Vilar (exp. B2ACNS240388)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061390",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "Anunci sobre aprovació definitiva de la Memòria valorada de les actuacions de manteniment al camí T-4240, ramal a Aqualeón, del grup 1b del Pla zonal",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061664",
+   "Administració local > Ajuntaments > Ajuntament d'Albinyana"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061390&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061664&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament d'Albinyana"
   ],
   [
-   "Resolució TER/4570/2026, de 17 de novembre, per la qual es considera no substancial la modificació de l'autorització ambiental L1AAI180358 atorgada a l'empresa Sapera Miquel, SL, per a una activitat ramadera porcina, al terme municipal de Pinós (exp. C1CNS260075)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061444",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061444&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Anunci pel qual se sotmet a informació pública la sol·licitud d'autorització administrativa prèvia, autorització administrativa de construcció, autorització del projecte d'actuació específica d'interès públic en sòl no urbanitzable i avaluació d'impacte ambiental del projecte de la planta solar fotovoltaica hibridada amb un sistema d'emmagatzematge mitjançant bateries anomenada PS_PB BESS Torrent, de 4,2 MW, sobre terreny en sòl no urbanitzable, als termes municipals de Verges i la Tallada d'Empordà, a la província de Girona, i la seva infraestructura d'evacuació, línies soterrades a 25 kV (exp. FUE-2026-05187947, ref. 03491)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061401",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "Anunci sobre aprovació definitiva de la modificació de les ordenances fiscals per a l'any 2027 (exp. 3293/2026)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061684",
+   "Administració local > Ajuntaments > Ajuntament de Begur"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061401&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061684&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Begur"
   ],
   [
-   "Anunci d'informació pública sobre una sol·licitud de concessió d'ocupació de terrenys de domini públic maritimoterrestre per a una caseta per a refugi d'embarcacions a Aigua Xelida, al terme municipal de Palafrugell (exp. CON2026-01501-G)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061365",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061365&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica"
-  ],
-  [
-   "Anunci sobre una sol·licitud d'investigació d'aigües subterrànies i concessió de LC Paper 1881, SA, a Sant Ferriol (ref. ACA_2021_EXP_ACA002CONC_00000194)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061399",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
+   "Anunci relatiu a les bases i la convocatòria del procés selectiu per a la cobertura definitiva d'una plaça de director/a de biblioteca (A2), i la constitució d'una borsa de treball, per a l'Ajuntament de Bellver de Cerdanya",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061645",
+   "Administració local > Ajuntaments > Ajuntament de Bellver de Cerdanya"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061399&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica > Agència Catalana de l'Aigua"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061645&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Bellver de Cerdanya"
   ],
   [
-   "Anunci relatiu a la signatura del Conveni de col·laboració formalitzat entre ArquinFAD i l'Institut Català del Sòl",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061341",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica > Institut Català del Sòl"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061341&type=01&language=ca_ES",
-   "Anuncis > Departament de Territori, Habitatge i Transició Ecològica > Institut Català del Sòl"
-  ],
-  [
-   "Resolució EDF/4560/2026, de 25 de novembre, per la qual es declara d'ofici el cessament d'activitats del centre d'educació infantil privat Els Verns, de Sant Just Desvern",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061431",
-   "Anuncis > Departament d'Educació i Formació Professional"
+   "Anunci sobre aprovació definitiva de l'Ordenança fiscal núm. 40, reguladora del preu públic per a la prestació del servei de menjador escolar de l'Escola Antoni Nat",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061619",
+   "Administració local > Ajuntaments > Ajuntament de Benissanet"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061431&type=01&language=ca_ES",
-   "Anuncis > Departament d'Educació i Formació Professional"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061619&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Benissanet"
   ],
   [
-   "Resolució EDF/4592/2026, de 4 de desembre, per la qual es convoquen les proves lliures per a l'obtenció del títol de graduat/ada en educació secundària obligatòria i per a l'obtenció del certificat de formació instrumental per a persones de més de 18 anys, corresponents a l'any 2027",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061412",
-   "Anuncis > Departament d'Educació i Formació Professional"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061412&type=01&language=ca_ES",
-   "Anuncis > Departament d'Educació i Formació Professional"
-  ],
-  [
-   "Edicte de 3 de desembre de 2026, pel qual se sotmet a informació pública el Projecte d'ordre de modificació del Decret 63/2026 i del Decret 66/2026, dels currículums dels cicles formatius de grau superior d'arts plàstiques i disseny de Tècniques Escultòriques en Pell i de Fosa Artística de la família professional artística d'escultura",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061382",
-   "Anuncis > Departament d'Educació i Formació Professional"
+   "Anunci sobre aprovació definitiva de l'Ordenança de civisme i convivència ciutadana de l'Ajuntament de Benissanet",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061615",
+   "Administració local > Ajuntaments > Ajuntament de Benissanet"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061382&type=01&language=ca_ES",
-   "Anuncis > Departament d'Educació i Formació Professional"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061615&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Benissanet"
   ],
   [
-   "Anunci de convocatòria d'un lloc de tècnic/a de comunicació per a Salut Terres de l'Ebre",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061425",
-   "Anuncis > Altres ens > Salut Terres de l'Ebre"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061425&type=01&language=ca_ES",
-   "Anuncis > Altres ens > Salut Terres de l'Ebre"
-  ],
-  [
-   "Edicte sobre aprovació definitiva de la primera, segona i tercera modificacions de la plantilla de personal i de la relació de llocs de treball",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061340",
-   "Administració local > Ajuntaments > Ajuntament d'Aitona"
+   "Edicte sobre contractacions de personal i nomenaments de funcionaris/àries",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061685",
+   "Administració local > Ajuntaments > Ajuntament de Caldes de Malavella"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061340&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Aitona"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061685&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Caldes de Malavella"
   ],
   [
-   "Edicte sobre aprovació definitiva de diversos projectes d'obres",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061420",
-   "Administració local > Ajuntaments > Ajuntament d'Aitona"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061420&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Aitona"
-  ],
-  [
-   "Anunci sobre aprovació de l'oferta pública d'ocupació de 2026",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061448",
-   "Administració local > Ajuntaments > Ajuntament d'Albesa"
+   "Anunci sobre aprovació definitiva del Projecte de les obres d'actuacions de millora en la mobilitat i la pacificació del trànsit a l'accés oest de Falset i en un tram de l'avinguda Catalunya",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061621",
+   "Administració local > Ajuntaments > Ajuntament de Falset"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061448&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Albesa"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061621&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Falset"
   ],
   [
-   "Anunci sobre aprovació definitiva de la modificació parcial de l'Ordenança municipal núm. 0.9, reguladora d'obres subjectes a règim de comunicació (exp. 1995/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061432",
-   "Administració local > Ajuntaments > Ajuntament d'Alcover"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061432&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Alcover"
-  ],
-  [
-   "Anunci sobre aprovació inicial de les bases reguladores de concursos fotogràfics organitzats per l'Ajuntament d'Artés (exp. 2751/26)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061344",
-   "Administració local > Ajuntaments > Ajuntament d'Artés"
+   "Anunci sobre aprovació de les bases reguladores i la convocatòria del procés de selecció per a la cobertura d'una plaça d'arquitecte/a, en règim de personal funcionari interí (exp. PRSE2026000038)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061677",
+   "Administració local > Ajuntaments > Ajuntament de Figueres"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061344&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Artés"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061677&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Figueres"
   ],
   [
-   "Anunci sobre aprovació de la presa en consideració de l'establiment del servei públic de recàrrega de vehicles elèctrics al municipi de Banyoles (exp. X2026012295)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061438",
-   "Administració local > Ajuntaments > Ajuntament de Banyoles"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061438&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Banyoles"
-  ],
-  [
-   "Edicte sobre aprovació inicial de la modificació de l'Ordenança de convivència i civisme",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061367",
-   "Administració local > Ajuntaments > Ajuntament de Bellvís"
+   "Edicte relatiu a les bases i la convocatòria del procés selectiu per a la constitució d'una borsa de treball d'administratius/ives",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061613",
+   "Administració local > Ajuntaments > Ajuntament de Gelida"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061367&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Bellvís"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061613&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Gelida"
   ],
   [
-   "Edicte sobre aprovació de la modificació de l'oferta d'ocupació pública de l'any 2024 (exp. 2240/2023)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061384",
-   "Administració local > Ajuntaments > Ajuntament de la Bisbal del Penedès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061384&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de la Bisbal del Penedès"
-  ],
-  [
-   "Anunci relatiu a la convocatòria i les bases reguladores del procés selectiu per a la cobertura en propietat d'una plaça de tècnic/a, de la plantilla de personal funcionari, de l'escala d'administració general, subescala tècnica, grup A, subgrup A1, mitjançant el sistema de concurs oposició lliure, i constitució d'una borsa de treball",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061419",
-   "Administració local > Ajuntaments > Ajuntament de les Borges Blanques"
+   "Edicte sobre aprovació inicial del Reglament de l'espai i el servei de cotreball (coworking) Smart Center",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061676",
+   "Administració local > Ajuntaments > Ajuntament de Lloret de Mar"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061419&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de les Borges Blanques"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061676&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Lloret de Mar"
   ],
   [
-   "Anunci sobre aprovació de la modificació de l'oferta pública d'ocupació de l'Ajuntament del Bruc per a l'any 2026",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061342",
-   "Administració local > Ajuntaments > Ajuntament del Bruc"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061342&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament del Bruc"
-  ],
-  [
-   "Anunci sobre aprovació inicial del Pla local de joventut de l'Ajuntament de Callús 2026-2030",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061354",
-   "Administració local > Ajuntaments > Ajuntament de Callús"
+   "Anunci sobre convocatòria de selecció, mitjançant el sistema de concurs oposició lliure, per cobrir temporalment una plaça d'oficial de la brigada municipal de l'Ajuntament de Martorell",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061668",
+   "Administració local > Ajuntaments > Ajuntament de Martorell"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061354&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Callús"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061668&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Martorell"
   ],
   [
-   "Edicte relatiu al Decret de nomenament d'agent de Policia Local, funcionari interí, per substitució per IT d'un agent de la Policia Local de Capellades (codi 2026/78, exp. 2026/1587)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061430",
-   "Administració local > Ajuntaments > Ajuntament de Capellades"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061430&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Capellades"
-  ],
-  [
-   "Edicte sobre aprovació definitiva de la declaració del Molí Paperer de Pau Vidal, del terme municipal de Capellades, com a Bé Cultural d'Interès Local (BCIL) (exp. 2025/1284, edicte 2026-77)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061406",
-   "Administració local > Ajuntaments > Ajuntament de Capellades"
+   "Edicte sobre aprovació del document d'avanç de planejament de modificació puntual del PGOU dels usos del polígon industrial Mas Roger de Pineda de Mar (núm. 5066/2023)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061666",
+   "Administració local > Ajuntaments > Ajuntament de Pineda de Mar"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061406&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Capellades"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061666&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Pineda de Mar"
   ],
   [
-   "Anunci sobre aprovació del Programa de participació ciutadana de l'avanç del Pla d'ordenació urbanística municipal (POUM) de Cardedeu",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061388",
-   "Administració local > Ajuntaments > Ajuntament de Cardedeu"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061388&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Cardedeu"
-  ],
-  [
-   "Anunci sobre aprovació definitiva del Projecte de les obres de construcció de l'escola La Popa, de Castellcir",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061387",
-   "Administració local > Ajuntaments > Ajuntament de Castellcir"
+   "Edicte sobre aprovació inicial del Pla estratègic de comerç 2026-2036 del Prat de Llobregat (exp. 33373/2026)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061660",
+   "Administració local > Ajuntaments > Ajuntament del Prat de Llobregat"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061387&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Castellcir"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061660&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament del Prat de Llobregat"
   ],
   [
-   "Anunci sobre bases específiques i convocatòria del procés de selecció, corresponent a una plaça de funcionari/ària de carrera, tècnic/a superior, coordinador/a de projectes de platges, de l'Àrea de Serveis Territorials de l'Ajuntament i constitució d'una borsa de treball",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061447",
-   "Administració local > Ajuntaments > Ajuntament de Castelldefels"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061447&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Castelldefels"
-  ],
-  [
-   "Anunci d'informació pública d'aprovació inicial d'una modificació puntual del Pla d'ordenació urbanística municipal (POUM) de Coll de Nargó",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061371",
-   "Administració local > Ajuntaments > Ajuntament de Coll de Nargó"
+   "Anunci relatiu a la ressenya al DOGC de les bases i la convocatòria del procés selectiu per a la provisió d'una plaça d'agent de la Policia Local en règim de personal funcionari de carrera, mitjançant concurs oposició lliure, a l'Ajuntament de Riells i Viabrea",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061630",
+   "Administració local > Ajuntaments > Ajuntament de Riells i Viabrea"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061371&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Coll de Nargó"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061630&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Riells i Viabrea"
   ],
   [
-   "Edicte sobre aprovació inicial de la ratificació de la modificació dels Estatuts del Consorci per a la Normalització Lingüística aprovada pel Ple del Consorci (exp. 2026041231 - C. 03.124.066)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061437",
-   "Administració local > Ajuntaments > Ajuntament de Girona"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061437&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Girona"
-  ],
-  [
-   "Edicte sobre aprovació inicial i exposició pública del Reglament dels Premis Bramant al teixit empresarial, comercial i turístic de Llançà",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061394",
-   "Administració local > Ajuntaments > Ajuntament de Llançà"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061394&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Llançà"
-  ],
-  [
-   "Anunci sobre aprovació de les bases reguladores per a l'atorgament de les subvencions en règim de concurrència competitiva de les regidories de Cultura, Esports, Joventut, Acció Social, Promoció Econòmica, Educació, i Famílies, Gent Gran i Igualtat",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061392",
-   "Administració local > Ajuntaments > Ajuntament de Llinars del Vallès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061392&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Llinars del Vallès"
-  ],
-  [
-   "Anunci sobre modificació de la relació de llocs de treball de l'Ajuntament de Maçanet de la Selva per establiment del complement de cap de torn",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061422",
-   "Administració local > Ajuntaments > Ajuntament de Maçanet de la Selva"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061422&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Maçanet de la Selva"
-  ],
-  [
-   "Anunci sobre modificació de l'Ordenança de la prestació patrimonial no tributària del servei d'aigua a Maçanet de la Selva",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061373",
-   "Administració local > Ajuntaments > Ajuntament de Maçanet de la Selva"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061373&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Maçanet de la Selva"
-  ],
-  [
-   "Anunci sobre aprovació de les bases i la convocatòria del procés de selecció d'una plaça d'arquitecte/a tècnic/a",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061418",
-   "Administració local > Ajuntaments > Ajuntament de Manlleu"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061418&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Manlleu"
-  ],
-  [
-   "Edicte relatiu a personal temporal per urgència de l'Administració (núm. 21-2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061376",
-   "Administració local > Ajuntaments > Ajuntament de Montellà i Martinet"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061376&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Montellà i Martinet"
-  ],
-  [
-   "Anunci sobre bases genèriques reguladores per a la concessió de subvencions, en règim de concurrència competitiva, en matèria de foment de projectes de cultura, esports i matèria social",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061356",
-   "Administració local > Ajuntaments > Ajuntament d'Olèrdola"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061356&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Olèrdola"
-  ],
-  [
-   "Anunci sobre aprovació definitiva de la modificació de la plantilla de personal i la relació de llocs de treball",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061440",
-   "Administració local > Ajuntaments > Ajuntament d'Olost"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061440&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament d'Olost"
-  ],
-  [
-   "Anunci d'informació pública d'un expedient de cessió gratuïta d'un bé immoble municipal per destinar-lo a oficina de correus (exp. 4311350006-2026-0000613)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061426",
-   "Administració local > Ajuntaments > Ajuntament del Pont d'Armentera"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061426&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament del Pont d'Armentera"
-  ],
-  [
-   "Edicte sobre aprovació definitiva del Projecte constructiu per a la connexió de pluvials de l'avinguda Marià Fortuny al barranc del Molinet (AT25145) (CONOBR-0304/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061339",
-   "Administració local > Ajuntaments > Ajuntament de Reus"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061339&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Reus"
-  ],
-  [
-   "Edicte sobre aprovació de la modificació parcial de l'oferta pública d'ocupació 2023 (exp. 254239K)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061414",
-   "Administració local > Ajuntaments > Ajuntament de la Roca del Vallès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061414&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de la Roca del Vallès"
-  ],
-  [
-   "Anunci sobre aprovació definitiva de la plantilla de personal de l'Ajuntament de Roda de Berà per a l'exercici 2027",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061346",
+   "Anunci sobre aprovació inicial del Projecte de renovació de canonades d'aigua potable al carrer Peixos i al carrer Mercadé de Roda de Berà",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061631",
    "Administració local > Ajuntaments > Ajuntament de Roda de Berà"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061346&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061631&type=01&language=ca_ES",
    "Administració local > Ajuntaments > Ajuntament de Roda de Berà"
   ],
   [
-   "Anunci sobre aprovació de la plantilla del personal municipal per a l'any 2027 (exp. 2026/004560)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061375",
-   "Administració local > Ajuntaments > Ajuntament de Roses"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061375&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Roses"
-  ],
-  [
-   "Edicte sobre aprovació definitiva del Projecte tècnic per al subministrament i la instal·lació de dos climatitzadors 2×1 a la sala polivalent de l'Espai Alexandra",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061424",
+   "Anunci sobre aprovació de les bases i la convocatòria del concurs oposició, pel torn lliure, d'una plaça d'auxiliar d'administració general de personal funcionari, vinculada al lloc de treball d'informador/a juvenil",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061663",
    "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061424&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061663&type=01&language=ca_ES",
    "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
-   "Anunci relatiu a les bases i la convocatòria del concurs oposició, pel torn lliure, d'una plaça de tècnic/a mitjà/ana de personal funcionari, vinculada al lloc de treball de tècnic/a mitjà/ana de cooperació",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061352",
+   "Anunci sobre la relació provisional de persones aspirants admeses i excloses del concurs oposició per cobrir una plaça de tècnic/a mitjà/ana en règim laboral fix, vinculada al lloc de treball de tècnic/a mitjà/ana de tecnologia",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061655",
    "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061352&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061655&type=01&language=ca_ES",
    "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
-   "Anunci sobre aprovació en la sessió del Ple del 12.11.2026 de l'adequació retributiva singular i excepcional dels llocs de treball d'enginyer/a superior i d'administratiu/iva de serveis econòmics (suport a Tresoreria)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061357",
-   "Administració local > Ajuntaments > Ajuntament de Sallent"
+   "Anunci sobre la relació provisional de persones aspirants admeses i excloses del concurs oposició per cobrir una plaça de tècnic/a superior en règim laboral fix, vinculada al lloc de treball de tècnic/a superior difusor/a - conservador/a",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061614",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061357&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sallent"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061614&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
-   "Anunci sobre aprovació de la modificació de l'article 2, Objecte social, dels Estatuts de l'empresa de serveis de Vilamajor La Municipal, SLU (exp. 444/2021)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061363",
-   "Administració local > Ajuntaments > Ajuntament de Sant Antoni de Vilamajor"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061363&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Antoni de Vilamajor"
-  ],
-  [
-   "Anunci sobre aprovació definitiva de la modificació de la plantilla de l'Ajuntament de Sant Celoni",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061397",
-   "Administració local > Ajuntaments > Ajuntament de Sant Celoni"
+   "Anunci sobre la relació provisional de persones aspirants admeses i excloses del concurs oposició per cobrir una plaça de tècnic/a superior en règim laboral fix, vinculada al lloc de treball de tècnic/a superior de salut pública - protecció de la salut",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061654",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061397&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Celoni"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061654&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
   ],
   [
-   "Anunci sobre aprovació definitiva de la modificació no substancial de la Memòria tècnica valorada de reparació de les patologies constructives de l'escola bressol Tricicle (exp. 9364/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061359",
+   "Anunci sobre la relació provisional de persones aspirants admeses i excloses del concurs oposició per cobrir dues places de tècnic/a auxiliar en règim laboral fix",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061628",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061628&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sabadell"
+  ],
+  [
+   "Anunci sobre aprovació de les bases de selecció per a la creació d'una borsa de treball de tècnics/tècniques orientadors/ores - formadors/ores (A2) (N404/2026/000064)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061641",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061641&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Anunci sobre aprovació de les bases de selecció per a la creació d'una borsa de treball de tècnics/tècniques orientadors/ores (A2) (N404/2026/000063)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061637",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061637&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Anunci sobre aprovació de les bases de selecció per a la creació d'una borsa de treball de tècnics/tècniques prospectors/ores empresarials (C1) (N404/2026/000062)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061617",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Descarrega",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061617&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sant Boi de Llobregat"
+  ],
+  [
+   "Anunci sobre el catàleg de llocs de treball de l'EPEL Cugat.cat",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061681",
    "Administració local > Ajuntaments > Ajuntament de Sant Cugat del Vallès"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061359&type=01&language=ca_ES",
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061681&type=01&language=ca_ES",
    "Administració local > Ajuntaments > Ajuntament de Sant Cugat del Vallès"
   ],
   [
-   "Anunci sobre aprovació inicial de l'expedient de modificació de crèdit núm. 5/2026, del pressupost vigent (exp. 2026/720, exp. 1794/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061361",
-   "Administració local > Ajuntaments > Ajuntament de Sant Iscle de Vallalta"
+   "Edicte sobre aprovació definitiva del Projecte executiu de la rotonda de la cruïlla del carrer Edison amb el carrer de les Masies",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061678",
+   "Administració local > Ajuntaments > Ajuntament de Sant Esteve Sesrovires"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061361&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Iscle de Vallalta"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061678&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Sant Esteve Sesrovires"
   ],
   [
-   "Anunci sobre aprovació definitiva del Projecte de pavimentació d'un tram del camí al banc de l'Oller de Sant Iscle de Vallalta (exp. 2026/1258, exp. 1812/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061400",
-   "Administració local > Ajuntaments > Ajuntament de Sant Iscle de Vallalta"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061400&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Iscle de Vallalta"
-  ],
-  [
-   "Anunci relatiu al procés selectiu per a la cobertura interina d'una plaça d'arquitecte/a de personal funcionari de l'Ajuntament de Sant Joan Despí, pel sistema de concurs oposició",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061345",
-   "Administració local > Ajuntaments > Ajuntament de Sant Joan Despí"
+   "Anunci sobre aprovació definitiva de la Memòria valorada per a la reposició de l'aglomerat a diversos vials al municipi de Santa Coloma de Cervelló",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061649",
+   "Administració local > Ajuntaments > Ajuntament de Santa Coloma de Cervelló"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061345&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Joan Despí"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061649&type=01&language=ca_ES",
+   "Administració local > Ajuntaments > Ajuntament de Santa Coloma de Cervelló"
   ],
   [
-   "Anunci sobre aprovació del Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i el Síndic de Greuges de Catalunya",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061391",
-   "Administració local > Ajuntaments > Ajuntament de Sant Vicenç dels Horts"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061391&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sant Vicenç dels Horts"
-  ],
-  [
-   "Anunci sobre aprovació inicial de les bases específiques per a l'adjudicació de divuit habitatges amb protecció oficial de lloguer de propietat de l'Institut Català del Sòl ubicats al municipi de Sitges",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061381",
-   "Administració local > Ajuntaments > Ajuntament de Sitges"
+   "Anunci relatiu a l'Acord de 18 de novembre de 2026, d'aprovació de la refosa de la relació de llocs de treball (RLT) de l'Institut Municipal d'Hisenda de Barcelona (IMH)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061657",
+   "Administració local > Altres organismes > Institut Municipal d'Hisenda de Barcelona"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061381&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sitges"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061657&type=01&language=ca_ES",
+   "Administració local > Altres organismes > Institut Municipal d'Hisenda de Barcelona"
   ],
   [
-   "Anunci sobre aprovació de les bases específiques per a l'adjudicació de set habitatges de protecció oficial en règim general de lloguer social de propietat de l'Ajuntament de Sitges ubicats a la Plana, destinats a persones de 65 anys o més",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061436",
-   "Administració local > Ajuntaments > Ajuntament de Sitges"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061436&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Sitges"
-  ],
-  [
-   "Anunci sobre bases reguladores per a l'atorgament de subvencions per a obres de millora de l'accessibilitat d'edificis i d'habitatges inclosos a l'Àrea d'Atenció Especial (AAE) del nucli antic de Solsona, programa 4",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061377",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
+   "Anunci d'aprovació definitiva de la plantilla orgànica del personal de l'Àrea Metropolitana de Barcelona, de l'Institut Metropolità de Promoció de Sòl i Gestió Patrimonial, i de l'Institut Metropolità del Taxi per a l'any 2027 (exp. 910613/26)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061650",
+   "Administració local > Altres organismes > Àrea Metropolitana de Barcelona"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061377&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061650&type=01&language=ca_ES",
+   "Administració local > Altres organismes > Àrea Metropolitana de Barcelona"
   ],
   [
-   "Anunci sobre bases reguladores per a l'atorgament de subvencions per a obres de millora de l'eficiència energètica d'edificis i habitatges inclosos a l'Àrea d'Atenció Especial (AAE) del nucli antic de Solsona, programa 3",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061349",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061349&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
-  ],
-  [
-   "Anunci sobre modificació de l'oferta extraordinària d'ocupació pública per a l'any 2026",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061343",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
+   "Anunci sobre convocatòria de l'oferta pública d'ocupació per a la provisió, en règim de contractació laboral, de 27 llocs de treball (taxa ordinària de reposició i nous serveis)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061644",
+   "Altres subjectes emissors > Consorci d'Atenció Primària de Salut Barcelona Esquerra"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061343&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Solsona"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061644&type=01&language=ca_ES",
+   "Altres subjectes emissors > Consorci d'Atenció Primària de Salut Barcelona Esquerra"
   ],
   [
-   "Anunci sobre aprovació definitiva del Projecte d'adequació d'edifici auxiliar per a nou crematori i sala de cerimònies, fase 2",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061355",
-   "Administració local > Ajuntaments > Ajuntament de Tarragona"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061355&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Tarragona"
-  ],
-  [
-   "Anunci sobre aprovació definitiva de la ratificació de la modificació dels Estatuts del Consorci per a la Normalització Lingüística (exp. 2687/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061408",
-   "Administració local > Ajuntaments > Ajuntament de Teià"
+   "Resolució sobre convocatòria de subvencions a entitats sense ànim de lucre (ref. BDNS 947012)",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061618",
+   "Altres subjectes emissors > Consorci del Barri de la Mina"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061408&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Teià"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061618&type=01&language=ca_ES",
+   "Altres subjectes emissors > Consorci del Barri de la Mina"
   ],
   [
-   "Edicte sobre aprovació definitiva de la Memòria valorada d'execució d'unes noves escales a la carretera de Montcada al barri de Xúquer",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061402",
-   "Administració local > Ajuntaments > Ajuntament de Terrassa"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061402&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Terrassa"
-  ],
-  [
-   "Anunci sobre aprovació inicial de la modificació del Pla especial integral d'ampliació d'usos i de les edificacions existents a la finca Vega Alegre (exp. 2596/2025)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061368",
-   "Administració local > Ajuntaments > Ajuntament de Tiana"
+   "Anunci sobre la Resolució 2026/LAB-01, de 8 de desembre de 2026, de la convocatòria ATML03-2026, de concurs de canvi de destinació per a la provisió d'un lloc de treball de personal laboral fix del Consorci del Transport Públic de l'Àrea de Lleida, Autoritat Territorial de Mobilitat",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061674",
+   "Altres subjectes emissors > Consorci del Transport Públic de l'Àrea de Lleida, Autoritat Territorial de Mobilitat"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061368&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Tiana"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061674&type=01&language=ca_ES",
+   "Altres subjectes emissors > Consorci del Transport Públic de l'Àrea de Lleida, Autoritat Territorial de Mobilitat"
   ],
   [
-   "Anunci relatiu a l'aprovació inicial de les cartes de serveis de l'Oficina Local d'Habitatge i del Servei Municipal de Psicologia",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061378",
-   "Administració local > Ajuntaments > Ajuntament de Tordera"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061378&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Tordera"
-  ],
-  [
-   "Anunci sobre aprovació inicial del Projecte bàsic i executiu per a la construcció d'un Centre d'Acollida Turística (exp. 3589/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061393",
-   "Administració local > Ajuntaments > Ajuntament de Tossa de Mar"
+   "Anunci pel qual es dona publicitat a la segona addenda, corresponent a l'exercici 2026, al Conveni entre l'Escola d'Administració Pública de Catalunya i l'Institut Europeu de la Mediterrània relatiu als serveis compartits de l'edifici del carrer Girona, 20, de Barcelona, per al període 2024-2027",
+   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061626",
+   "Altres subjectes emissors > Institut Europeu de la Mediterrània"
   ],
   [
    "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061393&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Tossa de Mar"
-  ],
-  [
-   "Anunci sobre aprovació definitiva del Reglament municipal del servei d'abastament d'aigua potable i la derogació del Reglament municipal del Registre de parelles de fet",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061364",
-   "Administració local > Ajuntaments > Ajuntament de la Vajol"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061364&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de la Vajol"
-  ],
-  [
-   "Edicte sobre informació pública d'una llicència ambiental (ACT-70/2026)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061445",
-   "Administració local > Ajuntaments > Ajuntament de Valls"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061445&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament de Valls"
-  ],
-  [
-   "Anunci relatiu a l'aprovació de la modificació de la relació de llocs de treball de la corporació per a l'exercici 2027",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061374",
-   "Administració local > Ajuntaments > Ajuntament del Vendrell"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061374&type=01&language=ca_ES",
-   "Administració local > Ajuntaments > Ajuntament del Vendrell"
-  ],
-  [
-   "Edicte sobre aprovació del Conveni de delegació de competències per a la recollida i el transport de la fracció orgànica dels residus municipals entre el Consell Comarcal de l'Alt Empordà i l'Ajuntament de Palau-saverdera",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061409",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Empordà"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061409&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Empordà"
-  ],
-  [
-   "Edicte relatiu a les bases específiques del procés selectiu, mitjançant el sistema de concurs oposició, per a la cobertura definitiva d'una plaça de tècnic/a mitjà/ana en educació social (ED-L-2), personal laboral fix, subgrup de classificació A2, i provisió del lloc de treball d'educador/a social adscrit/a al Servei de Benestar Social del Consell Comarcal de l'Alt Penedès",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061396",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061396&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Edicte relatiu a les bases específiques del procés selectiu, mitjançant el sistema de concurs oposició, per a la provisió d'una borsa de treball de personal tècnic superior, grup de classificació A1, per a llocs de treball de tècnic/a en dret per a assistència en matèria jurídica a municipis del Consell Comarcal de l'Alt Penedès",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061385",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061385&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Edicte relatiu a les bases específiques del procés selectiu per a la provisió definitiva, mitjançant el sistema de lliure designació, del lloc de treball de cap del Servei d'Ensenyament, Esports, Cultura i Patrimoni, subgrup de classificació A1, que es troba proveït temporalment per adscripció provisional",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061336",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061336&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal de l'Alt Penedès"
-  ],
-  [
-   "Anunci relatiu a l'assignació definitiva de la gestió delegada del servei d'atenció domiciliària (SAD)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061413",
-   "Administració local > Consells Comarcals > Consell Comarcal de la Conca de Barberà"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061413&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal de la Conca de Barberà"
-  ],
-  [
-   "Anunci sobre aprovació de les bases específiques i la convocatòria que han de regir el procés de selecció, mitjançant concurs oposició, per a la creació d'una borsa de treball d'enginyers/eres",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061351",
-   "Administració local > Consells Comarcals > Consell Comarcal del Baix Penedès"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061351&type=01&language=ca_ES",
-   "Administració local > Consells Comarcals > Consell Comarcal del Baix Penedès"
-  ],
-  [
-   "Resolució per la qual es dona publicitat a l'inici d'activitat del centre educatiu privat School of Rock Barcelona Sarrià, de Barcelona, que imparteix exclusivament ensenyaments no reglats de música",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061433",
-   "Altres subjectes emissors > Consorci d'Educació de Barcelona"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061433&type=01&language=ca_ES",
-   "Altres subjectes emissors > Consorci d'Educació de Barcelona"
-  ],
-  [
-   "Anunci sobre aprovació de l'oferta pública d'ocupació per a la contractació laboral fixa ordinària del Consorci de Comerç, Artesania i Moda de Catalunya (CCAM)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061380",
-   "Altres subjectes emissors > Consorci de Comerç, Artesania i Moda de Catalunya"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061380&type=01&language=ca_ES",
-   "Altres subjectes emissors > Consorci de Comerç, Artesania i Moda de Catalunya"
-  ],
-  [
-   "Anunci sobre aprovació definitiva de la modificació de la plantilla de personal del Consorci del Parc Natural de la Serra de Collserola per a l'any 2026 (exp. X2026000479)",
-   "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1061417",
-   "Altres subjectes emissors > Consorci del Parc Natural de la Serra de Collserola"
-  ],
-  [
-   "Descarrega",
-   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061417&type=01&language=ca_ES",
-   "Altres subjectes emissors > Consorci del Parc Natural de la Serra de Collserola"
+   "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1061626&type=01&language=ca_ES",
+   "Altres subjectes emissors > Institut Europeu de la Mediterrània"
   ]
  ]
 }
